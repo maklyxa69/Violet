@@ -1,2 +1,88 @@
+<div align="center">
+
+<img src="icon.png" width="160">
+
 # Violet
-Violet — lightweight video and audio downloader for Windows
+
+Lightweight video & audio downloader
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-8B5CF6)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB)
+![Version](https://img.shields.io/badge/Version-4.1.0-b388ff)
+
+[⬇ Скачать Violet](../../releases/latest)
+
+</div>
+
+---
+
+## О приложении
+
+Violet — компактное приложение для скачивания
+видео и музыки с различных платформ.
+
+## Возможности
+
+- Скачивание видео до 4K при наличии такого качества
+- Скачивание музыки
+- Выбор формата и качества
+- Выбор папки сохранения
+- История скачиваний
+- Пять цветовых тем
+- Звуки интерфейса
+- Анимированная заставка
+- Добавление собственных сайтов
+
+## Поддерживаемые платформы
+
+- YouTube
+- TikTok
+- Instagram
+- Twitch
+- VK Видео
+- Reddit
+- SoundCloud
+- Vimeo
+- Другие сайты, поддерживаемые yt-dlp
+
+## Форматы
+
+| Видео | Аудио |
+|-------|-------|
+| MP4 | MP3 |
+| MKV | WAV |
+| | M4A |
+
+## Установка
+
+1. Открой раздел Releases.
+2. Скачай Violet.exe.
+3. Запусти приложение.
+4. Вставь ссылку на видео.
+5. Выбери качество и нажми «Скачать».
+
+## Системные требования
+
+- Windows 10 / 11 x64
+- Подключение к интернету
+
+## Технологии
+
+- Python
+- PySide6
+- yt-dlp
+- FFmpeg
+
+## Использование
+
+Скачивайте только материалы, которые вы имеете
+право сохранять. Доступность загрузки зависит
+от конкретной платформы.
+
+---
+
+<div align="center">
+
+Made with 💜
+
+</div>
